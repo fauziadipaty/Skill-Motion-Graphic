@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B0618">
+<title>Skill Claude by fauziadipaty</title>
+<style>
+:root{--bg:#0b0618;--card:#150d2b;--text:#f3eeff;--muted:#b3a7d1;--accent:#a78bfa;--accent2:#e879f9;--line:#2a1f4d;--on:#fff;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0618;--card:#150d2b;--text:#f3eeff;--muted:#b3a7d1;--accent:#a78bfa;--accent2:#e879f9;--line:#2a1f4d}}
+:root[data-theme="dark"]{--bg:#0b0618;--card:#150d2b;--text:#f3eeff;--muted:#b3a7d1;--accent:#a78bfa;--accent2:#e879f9;--line:#2a1f4d}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:radial-gradient(900px 500px at 50% -80px,rgba(124,58,237,.35),transparent 70%),radial-gradient(600px 400px at 100% 40%,rgba(192,38,211,.15),transparent 70%),var(--bg);background-attachment:fixed;color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-weight:800;letter-spacing:-.02em}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;border:0}
+.btn.sm{padding:9px 18px;font-size:14px}
+.btn.ghost{background:none;color:var(--text);border:1px solid var(--line)}
+.hero{text-align:center;padding:56px 0 48px}
+.eyebrow{color:var(--accent);font-weight:600;font-size:14px}
+h1{font-size:clamp(30px,6vw,52px);line-height:1.12;margin:12px 0 16px;letter-spacing:-.03em}
+h2{font-size:clamp(24px,4vw,34px);margin:0 0 8px;letter-spacing:-.02em;text-align:center}
+.sub{color:var(--muted);text-align:center;max-width:560px;margin:0 auto 32px}
+.hero .sub{font-size:18px}
+.chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:24px 0 32px}
+.chip{border:1px solid var(--line);background:var(--card);padding:6px 14px;border-radius:999px;font-size:14px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+section{padding:48px 0}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--muted)}
+.num{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;font-weight:700;margin-bottom:12px}
+.price{max-width:420px;margin:0 auto;text-align:center;border:2px solid var(--accent);border-radius:24px;background:var(--card);padding:32px 24px}
+.old{color:var(--muted);text-decoration:line-through}
+.now{font-size:52px;font-weight:800;letter-spacing:-.03em;line-height:1.1}
+.badge{display:inline-block;background:var(--accent);color:var(--bg);font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px;margin-bottom:12px}
+ul.ck{list-style:none;padding:0;margin:20px 0 24px;text-align:left}
+ul.ck li{padding:6px 0 6px 28px;position:relative}
+ul.ck li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px;max-width:680px;margin-inline:auto}
+summary{cursor:pointer;font-weight:600}details p{color:var(--muted);margin:8px 0 0}
+.final{text-align:center;padding:56px 0}
+body{background-color:var(--bg);background-image:radial-gradient(rgba(167,139,250,.16) 1px,transparent 1px),radial-gradient(900px 520px at 72% 60px,rgba(124,58,237,.5),transparent 70%),radial-gradient(600px 400px at 0% 90%,rgba(192,38,211,.14),transparent 70%);background-size:28px 28px,auto,auto}
+.btn{background:linear-gradient(135deg,#fcd34d,#f59e0b);color:#2a1500;box-shadow:0 6px 24px rgba(245,158,11,.3)}
+.btn.ghost{background:none;color:var(--text);box-shadow:none}
+.logo{display:flex;align-items:center;gap:10px}
+.logo i{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,#8b5cf6,#6d28d9);display:grid;place-items:center;font-style:normal;font-size:14px;color:#fff}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center;text-align:left;padding:48px 0}
+.hero .sub{text-align:left;margin:0 0 8px}
+.hero .chips,.hero .cta{justify-content:flex-start}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:rgba(21,13,43,.7);padding:8px 16px;border-radius:999px;font-size:14px;font-weight:600}
+.pill i{width:8px;height:8px;border-radius:50%;background:#fbbf24}
+h1{font-size:clamp(34px,6vw,60px);line-height:1.08}
+h1 .g{background:linear-gradient(90deg,#8b5cf6,#c4b5fd);-webkit-background-clip:text;background-clip:text;color:transparent}
+.chip{border-radius:14px;padding:12px 16px;font-weight:600}
+.phone-wrap{position:relative;display:flex;justify-content:center}
+.phone{width:250px;border:6px solid #8b5cf6;border-radius:40px;background:#050309;padding:26px 16px;box-shadow:0 0 70px rgba(139,92,246,.55);display:flex;flex-direction:column;gap:12px;min-height:420px;justify-content:center}
+.b{padding:10px 14px;border-radius:16px;font-size:14px;max-width:90%}
+.b.u{align-self:flex-end;background:#6d28d9}
+.b.a{align-self:flex-start;background:#1e1438;border:1px solid var(--line)}
+.bar{height:10px;border-radius:6px;background:linear-gradient(90deg,#34d399,#10b981);margin-top:8px}
+.float{position:absolute;right:0;top:46%;background:#fff;color:#1d1233;font-weight:700;font-size:14px;padding:10px 16px;border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.float{right:8%}}
+footer{border-top:1px solid var(--line);padding:24px 0 32px;color:var(--muted);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<div class="w">
+<nav><span class="logo"><i>▶</i>fauziadipaty</span><a class="btn sm" href="#harga">Ambil skill-nya</a></nav>
+
+<header class="hero">
+<div>
+<span class="pill"><i></i>Buat kamu yang mau kerja lebih cepat dengan AI</span>
+<h1 style="margin-top:20px">Kerjakan Lebih Cepat dengan Claude, <span class="g">Tanpa Pusing Prompt</span></h1>
+<p class="sub">Skill siap pakai: kamu cukup kasih arahan singkat, <b>biar Claude yang ngurusin.</b></p>
+<div class="chips"><span class="chip">⚡ Tanpa ribet</span><span class="chip">✍️ Tanpa prompt dari nol</span><span class="chip">💸 Sekali bayar</span></div>
+<div class="cta"><a class="btn" href="#harga">Lihat penawaran</a><a class="btn ghost" href="#langkah">Cara kerjanya</a></div>
+</div>
+<div class="phone-wrap"><div class="phone"><div class="b u">Tolong kerjakan ini pakai skill ya</div><div class="b a">Siap, sedang disusun…<div class="bar"></div></div><div class="b a">Selesai. Mau ada yang direvisi?</div></div><div class="float">✓ Siap dipakai</div></div>
+</header>
+
+<section>
+<h2>Belum mulai karena ragu?</h2>
+<p class="sub">Tiga hal ini paling sering menahan orang.</p>
+<div class="grid">
+<div class="card"><h3>“Aku nggak ngerti nulis prompt.”</h3><p>Instruksi sudah tersusun di dalam skill. Kamu cukup jelaskan kebutuhanmu dengan kalimat biasa.</p></div>
+<div class="card"><h3>“Hasilnya takut berantakan.”</h3><p>Hasil kurang pas? Tinggal ketik bagian yang mau diubah, Claude yang merevisi.</p></div>
+<div class="card"><h3>“Takut ribet dipasang.”</h3><p>Akses dikirim lewat email dan ada panduan pemakaian, jadi kamu bisa langsung coba.</p></div>
+</div>
+</section>
+
+<section id="langkah">
+<h2>4 langkah, langsung jalan</h2>
+<p class="sub">Dari beli sampai dipakai, tidak butuh keahlian teknis.</p>
+<div class="grid">
+<div class="card"><div class="num">1</div><h3>Ambil skill-nya</h3><p>Selesaikan pembayaran, link akses dikirim ke emailmu.</p></div>
+<div class="card"><div class="num">2</div><h3>Pasang di Claude</h3><p>Ikuti panduan singkat yang disertakan di dalam paket.</p></div>
+<div class="card"><div class="num">3</div><h3>Kasih arahan singkat</h3><p>Tulis apa yang kamu butuhkan, tanpa template rumit.</p></div>
+<div class="card"><div class="num">4</div><h3>Cek dan revisi</h3><p>Minta Claude memperbaiki sampai hasilnya sesuai maumu.</p></div>
+</div>
+</section>
+
+<section id="harga">
+<h2>Sekali bayar, tanpa langganan</h2>
+<p class="sub">Tidak ada tagihan bulanan dari saya.</p>
+<div class="price">
+<span class="badge">Diskon spesial</span>
+<div><span class="old">Rp150.000</span></div>
+<div class="now">Rp59.000</div>
+<div style="color:var(--muted)">/ sekali bayar</div>
+<ul class="ck">
+<li>Skill Claude siap pakai</li>
+<li>Panduan cara pakai</li>
+<li>Link akses dikirim ke email</li>
+<li>Bayar sekali, tanpa langganan</li>
+</ul>
+<a class="btn" style="width:100%" href="https://lynk.id/fauziadipaty/lypo900gppex/checkout">Beli sekarang</a>
+</div>
+</section>
+
+<section>
+<h2>Yang sering ditanyain</h2>
+<p class="sub">Masih ragu? Mungkin jawabannya ada di sini.</p>
+<details><summary>Aku belum pernah pakai skill Claude. Bisa?</summary><p>Bisa. Ada panduan pemakaian, dan kamu cukup memberi arahan singkat dengan bahasa sehari-hari.</p></details>
+<details><summary>Bagaimana cara aksesnya setelah bayar?</summary><p>Link akses dikirim ke email yang kamu pakai saat pembayaran. Kalau belum terlihat, cek folder spam.</p></details>
+<details><summary>Ada biaya lain setelah bayar?</summary><p>Dari saya tidak ada, skill ini sekali bayar. Pemakaian Claude mengikuti paket dan batas dari Claude sendiri.</p></details>
+<details><summary>Hasilnya dijamin?</summary><p>Hasil tiap orang bisa berbeda, tergantung arahan yang kamu berikan. Tidak ada jaminan hasil atau penghasilan tertentu.</p></details>
+</section>
+
+<div class="final">
+<h2>Mulai coba hari ini.</h2>
+<p class="sub">Harga diskon Rp59.000, dari Rp150.000.</p>
+<a class="btn" href="https://lynk.id/fauziadipaty/lypo900gppex/checkout">Beli sekarang · Rp59.000</a>
+</div>
+</div>
+<footer><div class="w">© 2026 fauziadipaty. Hasil tiap orang berbeda. Claude adalah merek dagang Anthropic; produk ini dibuat secara independen dan tidak berafiliasi dengan Anthropic.</div></footer>
+</body>
+</html>
